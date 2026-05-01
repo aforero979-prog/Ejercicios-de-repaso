@@ -40,6 +40,10 @@ for( let i = 0 ; i < numeros.length ; i++) {
     }
 
 }
+
+return numerosDivPor3
+
 }
 
-console.log(numerosDivPor3)
+let divipor = divisiblespor3(numeros)
+console.log(divipor)
