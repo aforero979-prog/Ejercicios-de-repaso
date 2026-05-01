@@ -26,3 +26,20 @@ return numerosPares
 let pares = encontrarPares(numeros)
 console.log(pares)
 
+
+
+function divisiblespor3 (numeros) {
+
+let numerosDivPor3 = []
+
+for( let i = 0 ; i < numeros.length ; i++) {
+
+    if(numeros[i] % 3 === 0 ) {
+
+        numerosDivPor3.push(numeros[i])
+    }
+
+}
+}
+
+console.log(numerosDivPor3)
